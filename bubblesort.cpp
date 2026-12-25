@@ -41,10 +41,7 @@ public:
         }
     }
 
-    void process()
-    {
-        bubblesort();
-    }
+  
 };
 
 main()
@@ -52,7 +49,7 @@ main()
     Bsort q;
     q.input();
     q.output();
-    q.process();
+    q.bubblesort();
     cout<<"sorted array\n";
     q.output();
 }
